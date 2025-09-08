@@ -1,0 +1,357 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+    /* لون خلفية فاتح */
+    color: #343a40;
+    /* لون النص الأساسي */
+    scroll-behavior: smooth;
+    /* لجعل التمرير ناعمًا عند النقر على الروابط */
+}
+
+.navbar-shadow {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.hero-section {
+    background-image: url('../img/hero.png');
+    /* صورة خلفية افتراضية */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 8rem 0;
+    position: relative;
+    z-index: 1;
+    height: 100vh !important;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* تراكب داكن */
+    z-index: -1;
+}
+
+.content-hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #2196f3; */
+    height: 100%;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    /* حواف مستديرة */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: #4a90e2;
+    /* لون أيقونة الخدمة */
+}
+
+.btn-primary {
+    background-color: #4a90e2;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #357ABD;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* زر الحجز المغري */
+.btn-book-now {
+    background-color: #ff4500;
+    /* لون برتقالي محفز */
+    color: white;
+    padding: 1rem 3rem;
+    /* حجم أكبر */
+    border-radius: 0.75rem;
+    font-size: 1.25rem;
+    /* خط أكبر */
+    font-weight: 700;
+    box-shadow: 0 6px 12px rgba(255, 69, 0, 0.3);
+    /* ظل مع توهج */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-book-now:hover {
+    background-color: #e03e00;
+    /* لون أغمق عند الهوفر */
+    transform: scale(1.05) translateY(-3px);
+    /* تكبير وتحريك للأعلى */
+    box-shadow: 0 8px 16px rgba(255, 69, 0, 0.4);
+    /* ظل أكبر وتوهج أقوى */
+}
+
+.footer-link {
+    color: #6c757d;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #343a40;
+}
+
+/* أنماط قائمة الجوال الجديدة */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 99;
+    display: none;
+    /* مخفي افتراضياً */
+}
+
+.mobile-menu-panel {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    /* مخفي خارج الشاشة */
+    width: 80%;
+    /* عرض القائمة */
+    max-width: 300px;
+    height: 100%;
+    background-color: #ffffff;
+    z-index: 100;
+    transition: right 0.3s ease-in-out;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.mobile-menu-panel.open {
+    right: 0;
+    /* يظهر على الشاشة */
+}
+
+.mobile-menu-panel a {
+    display: block;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    /* مسافات داخلية أكبر للروابط */
+    color: #343a40;
+    font-size: 1.125rem;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mobile-menu-panel a:hover {
+    background-color: #f0f0f0;
+    color: #4a90e2;
+    /* تغيير لون النص عند الهوفر */
+}
+
+.mobile-menu-panel .close-button {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 2rem;
+    color: #343a40;
+    cursor: pointer;
+    z-index: 101;
+}
+
+/* أنماط زر الرجوع للأعلى */
+#back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: #4a90e2;
+    color: white;
+    padding: 0.75rem 1rem;
+    border-radius: 9999px;
+    /* شكل دائري */
+    display: none;
+    /* مخفي افتراضياً */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+    z-index: 90;
+}
+
+#back-to-top:hover {
+    background-color: #357ABD;
+    opacity: 0.9;
+}
+
+/* أنماط صفحة الحجز */
+.booking-form input[type="text"],
+.booking-form input[type="email"],
+.booking-form input[type="tel"],
+.booking-form textarea,
+.booking-form select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.booking-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.booking-form button[type="submit"] {
+    width: 100%;
+    padding: 1rem;
+    background-color: #28a745;
+    /* لون أخضر للزر */
+    color: white;
+    border-radius: 0.5rem;
+    font-size: 1.125rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.booking-form button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+.message-box {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    display: none;
+    /* Hidden by default */
+    text-align: center;
+}
+
+/* أنماط رسائل التحقق من الصحة */
+.error-message {
+    color: #dc3545;
+    /* لون أحمر للخطأ */
+    font-size: 0.875rem;
+    margin-top: -0.75rem;
+    margin-bottom: 0.75rem;
+    display: none;
+    /* مخفي افتراضياً */
+    text-align: right;
+}
+
+.booking-form input.error,
+.booking-form select.error,
+.booking-form textarea.error {
+    border-color: #dc3545;
+    /* إطار أحمر عند وجود خطأ */
+}
+
+/* أنماط ميزة Gemini API */
+#projectSummarySection {
+    background-color: #e0f2f7;
+    /* لون خلفية فاتح للملخص */
+    border: 1px solid #b2ebf2;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    margin-top: 2rem;
+    display: none;
+    /* مخفي افتراضياً */
+    text-align: right;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+#projectSummarySection h3 {
+    color: #2196f3;
+    /* لون أزرق للعنوان */
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+#projectSummarySection p {
+    color: #4a4a4a;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+#projectSummarySection ul {
+    list-style-type: disc;
+    padding-right: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+#projectSummarySection ul li {
+    margin-bottom: 0.5rem;
+    color: #4a4a4a;
+}
+
+.loading-indicator {
+    display: none;
+    text-align: center;
+    margin-top: 1rem;
+    color: #4a90e2;
+    font-weight: bold;
+}
+
+.loading-indicator i {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* تحسينات الهوفر لروابط التنقل */
+.nav-link {
+    position: relative;
+    padding: 0.5rem 0.75rem;
+    /* مسافة داخلية لزيادة منطقة النقر */
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #4a90e2;
+    /* لون أزرق عند الهوفر */
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    right: 0;
+    /* يبدأ من اليمين ليتناسب مع RTL */
+    background-color: #4a90e2;
+    transition: width 0.3s ease-out;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    left: 0;
+}

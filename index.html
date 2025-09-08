@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovex - تسريع التحول الرقمي الخاص بك</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="rtl">
+    <!-- شريط التنقل -->
+    <nav class="bg-white p-4 navbar-shadow fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="https://placehold.co/40x40/4a90e2/ffffff?text=I" alt="Innovex Logo" class="rounded-full">
+                <a href="#" class="text-2xl font-bold text-gray-800">Innovex</a>
+            </div>
+            <!-- ضبط المسافات في قائمة المينيو -->
+            <div class="hidden md:flex md:space-x-8 lg:space-x-10">
+                <a href="#hero-section" class="text-gray-600 hover:text-gray-900 nav-link">الرئيسية</a>
+                <a href="#about-us-section" class="text-gray-600 hover:text-gray-900 nav-link">من نحن</a>
+                <a href="#services-section" class="text-gray-600 hover:text-gray-900 nav-link">الخدمات</a>
+                <a href="#portfolio-section" class="text-gray-600 hover:text-gray-900 nav-link">معرض الأعمال</a>
+                <a href="#articles-section" class="text-gray-600 hover:text-gray-900 nav-link">المدونة</a>
+            </div>
+            <a href="#booking-section" class="btn-primary hidden md:block nav-link">اتصل بنا</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- قائمة الجوال الجديدة (لوحة جانبية وتراكب) -->
+    <div id="mobile-menu-overlay" class="mobile-menu-overlay"></div>
+    <div id="mobile-menu-panel" class="mobile-menu-panel">
+        <button class="close-button" id="mobile-menu-close"><i class="fas fa-times"></i></button>
+        <a href="#hero-section" class="nav-link">الرئيسية</a>
+        <a href="#about-us-section" class="nav-link">من نحن</a>
+        <a href="#services-section" class="nav-link">الخدمات</a>
+        <a href="#portfolio-section" class="nav-link">معرض الأعمال</a>
+        <a href="#articles-section" class="nav-link">المدونة</a>
+        <a href="#booking-section" class="nav-link">حجز موعد</a>
+        <a href="#contact-section" class="nav-link">اتصل بنا</a>
+    </div>
+
+    <!-- (Hero Section) -->
+    <section id="hero-section" class="hero-section text-center pt-24 h-100  ">
+        <div class="container content-hero  mx-auto px-4">
+            <h1 class="text-5xl font-bold mb-4 leading-tight">
+                سرّع تحولك الرقمي مع <span class="text-blue-300">Innovex</span>
+            </h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                نحن نساعد الشركات على الازدهار في العصر الرقمي من خلال بناء حلول مبتكرة.
+            </p>
+            <!-- زر احجز موعدك الآن المغري -->
+            <a href="#booking-section" class="btn-book-now inline-block nav-link">احجز موعدك الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section id="about-us-section" class="py-16 bg-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">من نحن</h2>
+                <p class="text-lg leading-relaxed text-gray-700 mb-4">
+                    Innovex هي وكالة رقمية إبداعية متخصصة في الحلول الرقمية الجميلة والفعالة. نحن شغوفون بما نقوم به،
+                    ونجلب هذا الشغف إلى كل مشروع.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    يتمتع فريقنا بمجموعة واسعة من المهارات والخبرات، ونقدم دائمًا عملًا عالي الجودة يتجاوز توقعات
+                    عملائنا.
+                </p>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="img/Founders.png" alt="About Us" class="rounded-lg shadow-lg max-w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خدماتنا -->
+    <section id="services-section" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12 text-gray-800">خدماتنا</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- بطاقة الخدمة 1 -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <i class="fas fa-desktop service-icon mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">تصميم الويب</h3>
+                    <p class="text-gray-600">تصميم مواقع ويب جذابة وسهلة الاستخدام.</p>
+                </div>
+                <!-- بطاقة الخدمة 2 -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <i class="fas fa-code service-icon mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">تطوير الويب</h3>
+                    <p class="text-gray-600">بناء حلول ويب قوية وفعالة.</p>
+                </div>
+                <!-- بطاقة الخدمة 3 -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <i class="fas fa-video service-icon mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">تحرير الفيديو</h3>
+                    <p class="text-gray-600">إنشاء محتوى فيديو احترافي وجذاب.</p>
+                </div>
+                <!-- بطاقة الخدمة 4 -->
+                <div class="card p-6 flex flex-col items-center text-center">
+                    <i class="fas fa-chart-bar service-icon mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">تحليل البيانات</h3>
+                    <p class="text-gray-600">تحويل البيانات إلى رؤى قابلة للتنفيذ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معرض أعمالنا -->
+    <section id="portfolio-section" class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12 text-gray-800">معرض أعمالنا</h2>
+            <div id="projects" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            </div>
+            <a href="#" class="btn-primary inline-block mt-12">عرض المزيد من المشاريع</a>
+        </div>
+    </section>
+
+    <!-- قسم أحدث المقالات -->
+    <section id="articles-section" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12 text-gray-800">أحدث المقالات</h2>
+            <div id="articles" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            </div>
+
+    </section>
+
+    <!-- قسم الحجز الجديد -->
+    <section id="booking-section" class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center max-w-2xl">
+            <h2 class="text-4xl font-bold mb-8 text-gray-800">احجز موعدك</h2>
+            <p class="text-lg text-gray-700 mb-8">
+                املأ النموذج أدناه وسيتواصل معك فريق خدمة العملاء لدينا لتأكيد حجزك.
+            </p>
+            <form action="./component/submit.php" method="post" id="bookingForm"
+                class="booking-form bg-gray-50 p-8 rounded-lg shadow-lg">
+                <div class="mb-4 text-right">
+                    <label for="fullName" class="block text-gray-700 text-sm font-bold mb-2">الاسم الكامل:</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك الكامل" required>
+                    <span id="fullNameError" class="error-message"></span>
+                </div>
+                <div class="mb-4 text-right">
+                    <label for="email" class="block text-gray-700 text-sm font-bold mb-2">البريد الإلكتروني:</label>
+                    <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <span id="emailError" class="error-message"></span>
+                </div>
+                <div class="mb-4 text-right">
+                    <label for="phone" class="block text-gray-700 text-sm font-bold mb-2">رقم الهاتف:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="أدخل رقم هاتفك" required>
+                    <span id="phoneError" class="error-message"></span>
+                </div>
+                <div class="mb-4 text-right">
+                    <label for="service" class="block text-gray-700 text-sm font-bold mb-2">الخدمة المطلوبة:</label>
+                    <select id="service" name="service" required>
+                        <option value="">اختر خدمة</option>
+                        <option value="تصميم الويب">تصميم الويب</option>
+                        <option value="تطوير الويب">تطوير الويب</option>
+                        <option value="تحرير الفيديو">تحرير الفيديو</option>
+                        <option value="تحليل البيانات">تحليل البيانات</option>
+                        <option value="أخرى">أخرى</option>
+                    </select>
+                    <span id="serviceError" class="error-message"></span>
+                </div>
+                <div class="mb-6 text-right">
+                    <label for="message" class="block text-gray-700 text-sm font-bold mb-2">رسالتك (اختياري):</label>
+                    <textarea id="message" name="message" placeholder="اكتب أي تفاصيل إضافية أو أسئلة"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">إرسال طلب الحجز</button>
+                <div id="bookingMessage" class="message-box">
+                    تم إرسال طلب الحجز بنجاح! سنتواصل معك قريباً.
+                </div>
+
+                <!-- زر ميزة Gemini API -->
+                <button type="button" id="generateSummaryBtn"
+                    class="btn-primary mt-4 w-full bg-purple-600 hover:bg-purple-700" style="display: none;">
+                    ✨ احصل على ملخص مشروعك المقترح ✨
+                </button>
+                <div class="loading-indicator" id="loadingIndicator">
+                    <i class="fas fa-spinner"></i> جاري إنشاء الملخص...
+                </div>
+                <div id="projectSummarySection">
+                    <h3>ملخص مشروعك المقترح</h3>
+                    <div id="projectSummaryContent"></div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا (لربط زر الاتصال به) -->
+    <section id="contact-section" class="py-16 bg-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-6 text-gray-800">تواصل معنا</h2>
+            <p class="text-lg text-gray-700 mb-8">
+                نحن هنا للإجابة على أسئلتك ومساعدتك في مشروعك القادم.
+            </p>
+            <a href="#booking-section" class="btn-primary inline-block">أرسل رسالة</a>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-col md:flex-row justify-center md:space-x-8 mb-8">
+                <a href="#hero-section" class="footer-link mx-2 md:mx-0 mb-2 md:mb-0 nav-link">الرئيسية</a>
+                <a href="#services-section" class="footer-link mx-2 md:mx-0 mb-2 md:mb-0 nav-link">الخدمات</a>
+                <a href="#booking-section" class="footer-link mx-2 md:mx-0 mb-2 md:mb-0 nav-link">حجز موعد</a>
+                <a href="#contact-section" class="footer-link mx-2 md:mx-0 nav-link">اتصل بنا</a>
+            </div>
+            <!-- تصحيح مسافات أيقونات السوشيال ميديا -->
+            <div class="flex justify-center space-x-6 md:space-x-8 mb-8">
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i
+                        class="fab fa-facebook-f text-2xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i
+                        class="fab fa-twitter text-2xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i
+                        class="fab fa-linkedin-in text-2xl"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i
+                        class="fab fa-instagram text-2xl"></i></a>
+            </div>
+            <p class="text-gray-400">&copy; 2022 Innovex. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- زر الرجوع للأعلى -->
+    <button id="back-to-top" title="الرجوع للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- jQuery 4 Beta (CDN) -->
+    <script src="https://code.jquery.com/jquery-4.0.0-beta.min.js"></script>
+
+    <!-- JavaScript Modules -->
+    <script src="js module/main.js"></script>
+    <script src="js module/navbarDynamic.js"></script>
+    <script src="js module/portfolioDynamic.js"></script>
+    <script src="js module/articlesDynamic.js"></script>
+    <script src="js module/mobileMenu.js"></script>
+    <script src="js module/smoothScrolling.js"></script>
+    <script src="js module/backToTop.js"></script>
+    <script src="js module/bookingFormValidation.js"></script>
+
+    <!-- مكتبة EmailJS -->
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+    <!-- تحميل الكود الخاص بك -->
+    <script type="module" src="js module/ContactEmailJS.js"></script>
+
+    <script>
+        (function () {
+            emailjs.init("YOUR_PUBLIC_KEY"); // استبدلها بـ Public Key بتاعك
+        })();
+    </script>
+
+
+</body>
+
+</html>
